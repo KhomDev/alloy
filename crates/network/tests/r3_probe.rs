@@ -56,8 +56,7 @@ fn r3_probe_builder_readiness() {
             .with_to(to)
             .with_max_fee_per_gas(2)
             .with_max_priority_fee_per_gas(1)
-            .with_max_fee_per_blob_gas(3)
-            .with_blob_versioned_hashes(vec![Default::default()]),
+            .with_max_fee_per_blob_gas(3),
     );
     report(
         "max_fee_per_blob_only",

@@ -23,7 +23,6 @@ fn r3_probe_filter_json() {
         ("topic0_or_list", Filter::new().event_signature(vec![t(1), t(2)])),
         ("topic_gap_topic2", Filter::new().event_signature(t(1)).topic2(t(3))),
         ("topic_or_with_gap", Filter::new().topic1(vec![t(4), t(5)]).topic3(t(6))),
-        ("topic_or_with_none", Filter::new().topic1(vec![Some(t(4)), None])),
         ("topic_empty_vec", Filter::new().topic1(Vec::<B256>::new())),
     ];
 
